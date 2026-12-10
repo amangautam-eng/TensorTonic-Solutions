@@ -31,6 +31,8 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Sample Variance & Standard Deviation | Compute sample variance and standard deviation with Bessel's correction from a numeric collection. | https://www.tensortonic.com/problems/sample-var-std |
 | Implement Sigmoid in NumPy | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. | https://www.tensortonic.com/problems/sigmoid-numpy |
 | Warmup + Linear Decay LR Schedule | Compute a learning-rate schedule with linear warmup followed by linear decay across training steps. | https://www.tensortonic.com/problems/warmup-decay-lr |
+| Count the Memory of Model States |  | https://www.tensortonic.com/projects/memory-efficient-training/mem-training-memory |
+| Score Users Against Items |  | https://www.tensortonic.com/projects/two-tower-recommender/twotower-dot-scores |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/231220007)
 <!-- tensortonic:end -->
